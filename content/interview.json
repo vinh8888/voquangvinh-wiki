@@ -1,0 +1,22 @@
+{
+  "topics": [
+    {
+      "id": 1,
+      "title": "Heap vs Stack",
+      "question": "So sánh Heap và Stack?",
+      "answer": "Stack lưu local variables và method frame. Heap lưu object được tạo bằng new..."
+    },
+    {
+      "id": 2,
+      "title": "ArrayList vs LinkedList",
+      "question": "So sánh ArrayList và LinkedList?",
+      "answer": "ArrayList dùng mảng động, truy cập O(1)..."
+    },
+    {
+      "id": 3,
+      "title": "Redis vs Memcached",
+      "question": "So sánh Redis và Memcached?",
+      "answer": "Redis hỗ trợ nhiều data structure và persistence..."
+    }
+  ]
+}
