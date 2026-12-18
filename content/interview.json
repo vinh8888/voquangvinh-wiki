@@ -3,8 +3,15 @@
     {
       "id": 1,
       "title": "Heap vs Stack",
+      "tags": ["Java", "JVM", "Memory"],
       "question": "So sánh Heap và Stack?",
-      "answer": "Stack lưu local variables và method frame. Heap lưu object được tạo bằng new..."
+      "answer": "Stack lưu local variables và method call. Heap lưu object và instance data.
+          Stack là vùng nhớ dành cho mỗi thread.,
+          Stack lưu primitive, reference variable và method frame.,
+          Heap dùng để lưu object được tạo bằng new.,
+          Heap được chia sẻ giữa các thread.,
+          Stack truy cập nhanh hơn Heap.,
+          Heap được quản lý bởi Garbage Collector."
     },
     {
       "id": 2,
